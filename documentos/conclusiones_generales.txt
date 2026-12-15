@@ -1,0 +1,9 @@
+1. Se analizaron cinco alternativas de regresion logistica para abordar el desbalance de clases.
+2. El modelo con mejor Balanced Accuracy en prueba fue Class Weight, con un valor de 0.6206.
+3. El mayor Recall de la clase fatal correspondio a Under-Sampling, con 0.5737.
+4. El modelo con mejor F1 para la clase fatal fue Class Weight, con 0.2827.
+5. En validacion cruzada, el mejor resultado de Balanced Accuracy correspondio a Over-Sampling.
+6. La variable con mayor importancia por permutacion fue MODALIDAD.
+7. La importancia de las variables representa una contribucion predictiva y no demuestra relaciones causales.
+8. El estudio clasifica retrospectivamente accidentes registrados; no constituye un sistema de prediccion anticipada de accidentes.
+9. Los resultados no deben utilizarse como sistema operativo de decision sin validacion externa y evaluacion adicional.
