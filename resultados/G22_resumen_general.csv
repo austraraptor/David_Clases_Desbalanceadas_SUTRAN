@@ -1,0 +1,6 @@
+Criterio,Modelo,Valor
+Mejor Balanced Accuracy en prueba,Class Weight,0.6206489025912061
+Mayor Recall fatal en prueba,Under-Sampling,0.5736842105263158
+Mejor F1 fatal en prueba,Class Weight,0.2826666666666667
+Mejor Balanced Accuracy en validacion,Over-Sampling,0.6128499940039115
+Variable mas importante,MODALIDAD,0.0734500477134258
